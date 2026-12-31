@@ -182,12 +182,7 @@ export interface EmailTemplate {
 }
 
 export type NewsletterStatus =
-	| "draft"
-	| "scheduled"
-	| "queued"
-	| "ab_testing"
-	| "sent"
-	| "failed";
+	"draft" | "scheduled" | "queued" | "ab_testing" | "sent" | "failed";
 
 export interface NewsletterMetrics {
 	total: number;

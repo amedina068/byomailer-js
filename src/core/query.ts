@@ -1,11 +1,6 @@
 /** A query value. Arrays use the PHP bracket form: `lists[0]=3`. */
 export type QueryValue =
-	| string
-	| number
-	| boolean
-	| null
-	| undefined
-	| readonly (string | number)[];
+	string | number | boolean | null | undefined | readonly (string | number)[];
 
 export type QueryParams = Readonly<Record<string, QueryValue>>;
 

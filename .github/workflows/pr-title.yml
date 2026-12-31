@@ -2,8 +2,11 @@ name: PR title
 
 # Makes sure that the title of each pull request follows Conventional Commits.
 # The job reads the title from the event. It does not check out the code.
+# It uses `pull_request`, not `pull_request_target`: the job needs only a
+# read token. Since December 2026 each `pull_request_target` run of this
+# workflow ended in a startup failure, so the required check never ran.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize, reopened]
 
 permissions:
